@@ -1,0 +1,11 @@
+// ply — base build configuration.
+//
+// Public, generic signing defaults. Your personal Apple Team ID and bundle id
+// come from a gitignored .env (copy .env.example -> .env and fill it in).
+// Xcode reads .env automatically through the optional include below, so you
+// never edit the tracked project to build with your own signing.
+
+PRODUCT_BUNDLE_IDENTIFIER = com.example.ply
+DEVELOPMENT_TEAM =
+
+#include? ".env"

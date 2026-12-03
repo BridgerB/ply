@@ -1,0 +1,23 @@
+# Xcode / build
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.moved-aside
+
+# macOS
+.DS_Store
+
+# Scans / captured data (never commit captured data)
+*.ply
+*.las
+*.laz
+*.e57
+*.stl
+*.obj
+*.usdz
+*.depth
+
+# Local signing / secrets (never commit)
+.env
